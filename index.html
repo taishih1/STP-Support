@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STP App - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            margin: 0 auto 15px;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+        }
+
+        h2 {
+            font-size: 20px;
+            color: #1a1a1a;
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+        }
+
+        .faq-item h3 {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .faq-item p {
+            margin-bottom: 0;
+            font-size: 15px;
+        }
+
+        .contact-section {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .contact-section p {
+            margin-bottom: 15px;
+        }
+
+        .contact-email {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .contact-email:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(255, 107, 53, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: rgba(255,255,255,0.9);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="app-icon">🚴</div>
+                <h1>STP App</h1>
+                <p class="subtitle">Seattle to Portland Ride Companion</p>
+            </div>
+
+            <h2>About</h2>
+            <p>STP App is your companion for the Seattle to Portland bike ride. Track your progress along the 206-mile route, view weather forecasts for each checkpoint, and get alerts as you approach rest stops.</p>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h3>How do I see my position on the route?</h3>
+                <p>Enable location access when prompted, then tap the Map tab. Your position will appear as a blue dot on the STP route. The app shows all 12 checkpoints along the way.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How does the weather forecast work?</h3>
+                <p>The app shows weather forecasts for each checkpoint based on your expected arrival time. Set your start time and pace in Settings to get personalized forecasts.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I get alerts when approaching checkpoints?</h3>
+                <p>Yes! Enable notifications and the app will alert you when you're within 2 miles of each checkpoint. This works even when your phone is locked.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Does the app work offline?</h3>
+                <p>The route map and checkpoint information work offline. Weather data requires an internet connection but is cached for up to an hour.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I set my expected pace?</h3>
+                <p>Go to Settings and adjust your average speed. The app will calculate your expected arrival time at each checkpoint based on your pace.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Why does the app need "Always" location access?</h3>
+                <p>To send checkpoint alerts while your phone is in your pocket during the ride. You can use "While Using" if you prefer, but you'll only get alerts when the app is open.</p>
+            </div>
+
+            <h2>Privacy</h2>
+            <p>Your location is only used to show your position on the route and send checkpoint alerts. We don't store or share your location data. <a href="privacy/">Read our full Privacy Policy</a>.</p>
+
+            <h2>Contact Us</h2>
+            <div class="contact-section">
+                <p>Have a question or feedback? We'd love to hear from you.</p>
+                <a href="mailto:taishih00000@gmail.com" class="contact-email">Email Support</a>
+            </div>
+        </div>
+
+        <p class="footer">&copy; 2026 STP App. All rights reserved.</p>
+    </div>
+</body>
+</html>

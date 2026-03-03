@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STP App - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            margin: 0 auto 15px;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .updated {
+            color: #888;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        h2 {
+            font-size: 20px;
+            color: #1a1a1a;
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        ul {
+            margin: 0 0 15px 20px;
+            color: #555;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 15px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            color: #2e7d32;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #ff6b35;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: rgba(255,255,255,0.9);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="app-icon">🚴</div>
+                <h1>Privacy Policy</h1>
+                <p class="subtitle">STP App</p>
+                <p class="updated">Last updated: March 3, 2026</p>
+            </div>
+
+            <h2>Overview</h2>
+            <p>STP App is designed with your privacy in mind. We collect only the minimum data necessary to help you navigate the Seattle to Portland bike ride.</p>
+
+            <div class="highlight-box">
+                <p><strong>Key Point:</strong> Your location data stays on your device. We do not upload, store, or share your GPS location with any server or third party.</p>
+            </div>
+
+            <h2>Information We Collect</h2>
+            <p>When you use STP App, we access:</p>
+            <ul>
+                <li><strong>Location Data:</strong> Your device's GPS location, used only to show your position on the route map and trigger checkpoint alerts. This data never leaves your device.</li>
+                <li><strong>User Preferences:</strong> Your settings (pace, start time, notification preferences) are stored locally on your device.</li>
+            </ul>
+
+            <h2>How We Use Your Information</h2>
+            <p>Your information is used solely to:</p>
+            <ul>
+                <li>Display your current position on the STP route map</li>
+                <li>Calculate estimated arrival times at checkpoints</li>
+                <li>Send local notifications when you approach checkpoints</li>
+                <li>Show relevant weather forecasts based on your expected arrival times</li>
+            </ul>
+
+            <h2>Weather Data</h2>
+            <p>The app fetches weather forecasts from OpenWeatherMap for the 12 STP checkpoints. To reduce API calls and improve performance:</p>
+            <ul>
+                <li>Weather data is cached in Firebase Firestore, shared across all users</li>
+                <li>Only checkpoint locations and times are used for weather lookups</li>
+                <li>Your personal location is never sent to weather services</li>
+            </ul>
+
+            <h2>Data Storage</h2>
+            <ul>
+                <li><strong>On Your Device:</strong> Your preferences, pace settings, and any personal data remain stored locally using iOS secure storage.</li>
+                <li><strong>In the Cloud:</strong> Only anonymized weather cache data is stored in Firebase. No user-identifiable information is uploaded.</li>
+            </ul>
+
+            <h2>Data Sharing</h2>
+            <p>We do not sell, rent, or share your personal data with any third parties. Your location data never leaves your device.</p>
+
+            <h2>No Tracking or Analytics</h2>
+            <p>STP App does not use:</p>
+            <ul>
+                <li>Advertising trackers or identifiers</li>
+                <li>Analytics SDKs (Google Analytics, Facebook, etc.)</li>
+                <li>User behavior tracking</li>
+                <li>Crash reporting that collects personal data</li>
+            </ul>
+
+            <h2>Your Choices</h2>
+            <p>You have full control over your data:</p>
+            <ul>
+                <li><strong>Deny location access</strong> to use the app without GPS features</li>
+                <li><strong>Choose "While Using"</strong> instead of "Always" for location access</li>
+                <li><strong>Disable notifications</strong> if you don't want checkpoint alerts</li>
+                <li><strong>Delete the app</strong> to remove all locally stored data</li>
+            </ul>
+
+            <h2>Children's Privacy</h2>
+            <p>STP App does not knowingly collect personal information from children under 13. The app is designed for cyclists participating in the Seattle to Portland ride.</p>
+
+            <h2>Changes to This Policy</h2>
+            <p>We may update this privacy policy from time to time. We will notify you of any significant changes by updating the "Last updated" date at the top of this page.</p>
+
+            <h2>Contact Us</h2>
+            <p>If you have questions about this privacy policy or your data, please contact us at:</p>
+            <p><a href="mailto:taishih00000@gmail.com">taishih00000@gmail.com</a></p>
+
+            <a href="../" class="back-link">&larr; Back to Support</a>
+        </div>
+
+        <p class="footer">&copy; 2026 STP App. All rights reserved.</p>
+    </div>
+</body>
+</html>
