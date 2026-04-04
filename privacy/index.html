@@ -132,7 +132,7 @@
                 <div class="app-icon">🚴</div>
                 <h1>Privacy Policy</h1>
                 <p class="subtitle">STP App</p>
-                <p class="updated">Last updated: March 3, 2026</p>
+                <p class="updated">Last updated: April 4, 2026</p>
             </div>
 
             <h2>Overview</h2>
@@ -145,8 +145,10 @@
             <h2>Information We Collect</h2>
             <p>When you use STP App, we access:</p>
             <ul>
-                <li><strong>Location Data:</strong> Your device's GPS location, used only to show your position on the route map and trigger checkpoint alerts. This data never leaves your device.</li>
+                <li><strong>Location Data:</strong> Your device's GPS location, used to show your position on the route map and trigger checkpoint alerts.</li>
                 <li><strong>User Preferences:</strong> Your settings (pace, start time, notification preferences) are stored locally on your device.</li>
+                <li><strong>Profile Information:</strong> Your name and bib number, which you provide and which are displayed with any photos you share.</li>
+                <li><strong>Photos:</strong> Photos you choose to share are uploaded to Google Photos and displayed to other app users.</li>
             </ul>
 
             <h2>How We Use Your Information</h2>
@@ -156,6 +158,16 @@
                 <li>Calculate estimated arrival times at checkpoints</li>
                 <li>Send local notifications when you approach checkpoints</li>
                 <li>Show relevant weather forecasts based on your expected arrival times</li>
+            </ul>
+
+            <h2>Photo Sharing</h2>
+            <p>STP App includes a photo feed where riders can share photos from the ride:</p>
+            <ul>
+                <li><strong>What's Shared:</strong> When you post a photo, your name, bib number, caption, and the photo itself are visible to all app users.</li>
+                <li><strong>Photo Storage:</strong> Photos are stored in Google Photos and post data (captions, likes) is stored in Firebase Firestore.</li>
+                <li><strong>Location in Photos:</strong> If your photo contains GPS metadata, it may be used to categorize the photo by checkpoint location.</li>
+                <li><strong>Interactions:</strong> Other users can "like" your photos. There is no commenting, messaging, or other direct interaction between users.</li>
+                <li><strong>Visibility:</strong> All shared photos are visible to all STP App users. Do not share photos you wish to keep private.</li>
             </ul>
 
             <h2>Weather Data</h2>
@@ -168,12 +180,12 @@
 
             <h2>Data Storage</h2>
             <ul>
-                <li><strong>On Your Device:</strong> Your preferences, pace settings, and any personal data remain stored locally using iOS secure storage.</li>
-                <li><strong>In the Cloud:</strong> Only anonymized weather cache data is stored in Firebase. No user-identifiable information is uploaded.</li>
+                <li><strong>On Your Device:</strong> Your preferences, pace settings, and profile information are stored locally using iOS secure storage.</li>
+                <li><strong>In the Cloud:</strong> Weather cache data is stored in Firebase. If you share photos, your posts (including name, bib number, captions, and photos) are stored in Firebase Firestore and Google Photos.</li>
             </ul>
 
             <h2>Data Sharing</h2>
-            <p>We do not sell, rent, or share your personal data with any third parties. Your location data never leaves your device.</p>
+            <p>We do not sell, rent, or share your personal data with any third parties. Your location data never leaves your device except when embedded in photos you choose to share. Photos you post are visible to other STP App users.</p>
 
             <h2>No Tracking or Analytics</h2>
             <p>STP App does not use:</p>
